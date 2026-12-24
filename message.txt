@@ -1,5 +1,7 @@
-<<<<<<< HEAD
+ feature-improvement
 Message from main branch
-=======
+
+Message from main branch
+ main
 Message from feature branch
->>>>>>> feature-greeting
+ feature-greeting
